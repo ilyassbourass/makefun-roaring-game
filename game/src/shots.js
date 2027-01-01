@@ -197,6 +197,8 @@ function finalScene() {
   });
 }
 
+// 4.8 s is the cover: the swept stone is a few metres short of the house with its trail behind
+// it; 5.3 s is the sweep close-up, the stone arriving on the four-foot with the brooms on it.
 export function stageShot(name) {
   switch (name) {
     case 'aim':

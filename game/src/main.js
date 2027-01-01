@@ -296,6 +296,8 @@ function buildScene() {
   };
 }
 
+// requestAnimationFrame only measures wall time: the match itself advances in fixed 1/60 s
+// updates, so a slow frame catches up in several steps and the ice never runs in slow motion.
 function runGame() {
   let last = performance.now();
   let accumulator = 0;

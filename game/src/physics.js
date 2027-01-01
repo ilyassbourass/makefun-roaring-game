@@ -48,7 +48,11 @@ function isPastBack(x, dir) {
   return dir === 1 ? x > SHEET.backX : x < SHEET.length - SHEET.backX;
 }
 
-/** One sub-step of every stone on the ice. Returns events (knocks and outs) when `events` is given. */
+/**
+ * One sub-step of every stone on the ice: friction and curl for each moving stone, a dead
+ * bounce off the side boards, and equal-mass stone-on-stone impulses along the line of
+ * centres. Returns the knock and out events met on the way (for the sound and the rings).
+ */
 export function stepStones(stones, dt, dir, sweepId) {
   const events = [];
   const r = SHEET.stoneR;

@@ -214,6 +214,7 @@ function drawMinimap(ctx, scene) {
   text(ctx, match.hammer === 0 ? 'THE HAMMER LIES WITH AILSA' : 'THE HAMMER LIES WITH MORVEN', x + 14, 174, 9.5, PALETTE.gold, { weight: '600' });
 }
 
+// The two coach lines shown in the control deck for each phase of a throw.
 const HINTS = {
   aim: ['Move the mouse to aim  ·  A / D or right-click flips the curl', 'Click or press SPACE to start the weight meter'],
   charge: ['Release the button (or SPACE) when the meter shows your weight', 'The dots preview the curl  ·  you can still sweep the stone after'],

@@ -8,6 +8,8 @@ import { FONT_UI, PALETTE, PHYSICS, SHEET, TEAMS, VIEW } from './config.js';
 import { createRandom } from './random.js';
 import { drawControlDeck, drawOverlay, drawScoreboard } from './scoreboard.js';
 
+// The scoring end fills the middle of the canvas: 68 px per metre puts the 3.66 m house at a
+// little over 120 px radius, with room for the release point at the left and the back line right.
 const SCALE = 68; // pixels per metre in the main view
 const ICE_CENTER_Y = 366;
 const ICE_TOP = ICE_CENTER_Y - SHEET.halfWidth * SCALE;
