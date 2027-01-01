@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=7", "note": "Mid-end sweep: Ailsa's stone running through the house with the brooms on and the frost trail behind it" },
+  { "name": "2-aim.jpg", "query": "?shot=aim&seed=1", "note": "Second end, aiming: curl preview, target reticle and weight meter set to draw weight" },
+  { "name": "3-sweep.jpg", "query": "?shot=sweep&seed=1", "note": "Late in the throw: the swept swath and trail stretch back up the sheet" },
+  { "name": "4-final.jpg", "query": "?shot=final&seed=1", "note": "Full time: the card shows Ailsa winning 4-2 with the house still in view" }
+]
